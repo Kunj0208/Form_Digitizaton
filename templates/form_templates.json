@@ -1,0 +1,11 @@
+{
+  "application_form": {
+    "fields": {
+      "name": ["name", "full name", "applicant name","Proposed Insured's Name"],
+      "contact": ["contact", "phone", "mobile", "contact number"],
+      "email": ["email", "e-mail", "email address"],
+      "address": ["address", "home address"],
+      "date": ["date", "date of birth", "dob"]
+    }
+  }
+}

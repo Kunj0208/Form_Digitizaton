@@ -1,0 +1,12 @@
+FORM EXTRACTION REPORT
+==================================================
+
+Total forms processed: 1
+Forms with errors: 0
+
+FIELD EXTRACTION STATISTICS:
+------------------------------
+Name: 1/1 (100.0%)
+
+Detailed results saved to: C:\Users\HP\PycharmProjects\form_digitization\output\enhanced_extracted_data.csv
+Annotated images saved to: C:\Users\HP\PycharmProjects\form_digitization\forms\processed
